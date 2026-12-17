@@ -1,0 +1,13 @@
+{
+  "primos": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "corrimiento_inicial": 0.08,
+  "velocidad_inicial_c": 0.08,
+  "pixeles_imagen": 101
+}
